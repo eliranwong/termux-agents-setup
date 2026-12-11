@@ -15,10 +15,15 @@ Install ubuntu following the instructions at [install_ubuntu.md](install_ubuntu.
 * Antigravity CLI: Install antigravity cli following the instructions at [install_antigravity_cli.md](install_antigravity_cli.md).
 * Claude Code: Install claude code following the instructions at [install_claude_code.md](install_claude_code.md).
 * Codex CLI: Install codex cli following the instructions at [install_codex_cli.md](install_codex_cli.md).
+* Grok Build: Install grok build following the instructions at [install_grok_build.md](install_grok_build.md).
 
 ## Install Ollama [Optional]
 
 Install ollama following the instructions at [install_ollama.md](install_ollama.md).
+
+## Remote Agent Server & Client on Android [Optional]
+
+Run `agent-server` inside Termux Ubuntu or connect to a remote workstation from the Android app following the instructions at [setup_remote_agent.md](setup_remote_agent.md).
 
 # Screenshots
 
